@@ -1,0 +1,23 @@
+@import "tailwindcss";
+html, body {
+  overflow-x: hidden;
+}
+
+
+.shadow {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+.container {
+    padding: 0 30px;
+}
+/* img {
+  width: 100%;
+} */
+.swiper-button-next, & ~ .swiper-button-next, &.swiper-rtl .swiper-button-prev, &.swiper-rtl ~ .swiper-button-prev {
+    right: var(--swiper-navigation-sides-offset, 4px);
+    left: auto;
+    color: white !important;
+}
+.swiper-button-prev, & ~ .swiper-button-prev, &.swiper-rtl .swiper-button-next, &.swiper-rtl ~ .swiper-button-next {
+    color: white !important;
+}
